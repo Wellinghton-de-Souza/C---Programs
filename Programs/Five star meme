@@ -1,0 +1,40 @@
+#include <stdio.h>
+
+int main() {
+    int opcao = 0;
+    printf("Poderia fornecer uma nota de 1 a 5? ");
+    scanf("%d", &opcao);
+        
+        switch (opcao) {
+            case 1:
+                printf("\nEstamos arrendondando sua nota para 5.\nObrigado pela preferencia. <3");
+                printf("\n★★★★★");
+            break;
+            
+            case 2:
+                printf("Hmmm, vamos melhorar nesses criterios ai heim.");
+                printf("\n★★✩✩✩");
+            break;
+            
+            case 3:
+                printf("Na média ainda passa nos dias de hoje? Pq passemos nos seus criterios.");
+                printf("\n★★★✩✩");
+            break;
+            
+            case 4:
+                printf("Oloko, ai sim, thanks for you devices.");
+                printf("\n★★★★✩");
+            break;
+
+            case 5: 
+                printf("Tem certeza da sua escolha?\nVamos colocar com 4 estrelas apenas por via de duvida...");
+                printf("★★★★✩");
+            break;
+
+            default:
+                printf("Não está seguindo os criterios...");
+                
+        }  
+    
+    return 0;
+}
