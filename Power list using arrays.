@@ -1,0 +1,51 @@
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+int main (){
+    //Esse * no codigo é para otimizar o vetor.
+    char *original[5] = {"Vida", "Escudo", "Moeda", "Bomba", "Velocidade"}; 
+    char *copia[5];
+    int i, posicao;
+
+    // Se definir uma variavel dentro de um for, ela não sai dele. Meio que "Morre".
+    // Aqui a gente faz a copia receber a original. 
+
+    for (i = 0; i < 5; i++){
+        copia[i] = original[i];
+    }
+
+    int tamanho = 5;
+    srand(time(NULL)); // RNG - a partir da hora atual.
+
+    printf("Sorteando 3 Powerups: \n\n");
+
+    for (int vez = 0; vez < 3; vez++){
+        posicao = rand() % tamanho;
+
+        printf("Sorteando: %s (posicao %d) \n", copia[posicao], posicao);
+
+        for (i = posicao; i < tamanho - 1; i++){
+            copia[i] = copia[i + 1];
+        }
+
+        tamanho --;
+        printf("Ainda no pote: ");
+
+        for(i = 0; i < tamanho; i++){
+            printf("[%s]", copia[i]);
+        }
+
+        printf("\n\n");
+    }
+}
+
+// Se quiser conferir se o programa modificou as variaveis principais:
+
+printf("Orignal: ");
+    for (i = 0; i < 5; i++){
+        printf("\n [%s]", original[i]);
+    }
+    return 0;
+}
