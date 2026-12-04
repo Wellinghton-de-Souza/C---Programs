@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main () {
+
+	int nota = 7;
+  printf("%s", nota >= 6 ? "Aprovado" : "Reprovado" );
+
+return 0;
+}
+
+/* Ternário é uma maneira de deixar o código mais otimizado, caso não queira usar o if-else. É uma maneira interessante de fazer um código de uma linha. 
+
+Obs: “?” “:”
+Obs: O “%s” é para imprimir a frase.
+Obs: Cuidado com essas aspas do docs.*/
+
+Vamos melhorar um pouco esse codigo? 2.0 Com entrada do usuario.
+
+#include <stdio.h>
+
+int main () {
+
+	int nota;
+    printf("Poderia digitar uma nota? ");
+    scanf("%d", &nota);
+    printf("%s", nota >= 6 ? "Aprovado" : "Reprovado" );
+
+return 0;
+}
